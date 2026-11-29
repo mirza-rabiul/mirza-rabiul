@@ -9,6 +9,7 @@
 I study how the electronic structure of 2D semiconductors shapes device behavior, and how that behavior can be modeled, simulated and used in analog and mixed-signal electronic systems.
 
 <a href="https://mirza-rabiul.github.io"><img src="https://img.shields.io/badge/Website-Portfolio-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+
 <a href="https://www.linkedin.com/in/mirza-rabiul-hasan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://scholar.google.com/citations?user=l3jPuwEAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
 <a href="https://www.youtube.com/@space_n_time"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
