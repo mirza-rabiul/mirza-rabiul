@@ -33,7 +33,9 @@ I study how the electronic structure of 2D semiconductors shapes device behavior
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mirza-rabiul&theme=tokyonight" width="600" alt="Profile summary"/>
 </p>
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mirza-rabiul&bg_color=0a1220&color=22d3ee&line=a78bfa&point=ffffff&area=true&area_color=22d3ee&hide_border=true" width="100%" alt="Contribution activity graph"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mirza-rabiul&theme=tokyonight" width="280" alt="Repositories per language"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mirza-rabiul&theme=tokyonight" width="280" alt="Most committed language"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mirza-rabiul&theme=tokyonight&utcOffset=6" width="280" alt="Productive time of day"/>
 </p>
 
 <p align="left"><img src="assets/sec-skills.svg" width="420" alt="section"/></p>
