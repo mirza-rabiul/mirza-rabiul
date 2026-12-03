@@ -24,7 +24,6 @@ I study how the electronic structure of 2D semiconductors shapes device behavior
 
 <p align="center">
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mirza-rabiul&theme=tokyonight" width="420" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mirza-rabiul&layout=compact&langs_count=8&bg_color=0a1220&title_color=f472b6&text_color=c9d1d9&icon_color=fbbf24&border_color=1f3556" width="420" alt="Most used languages"/>
 </p>
 <p align="center">
 <img src="https://streak-stats.demolab.com/?user=mirza-rabiul&background=0A1220&border=1F3556&stroke=1F3556&ring=22D3EE&fire=F472B6&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=22D3EE&sideLabels=A78BFA&dates=8FA5C2" width="600" alt="GitHub streak"/>
